@@ -44,7 +44,7 @@ Project-specific constants, frequency tables, constraint algorithms, and other i
 
 ## Related Ecosystem
 
-- [DGAF-Framework](https://github.com/ndrorchestration/DGAF-Framework) — separate governance/evaluation research track
+- [Agentic Governance Orchestrator (AGO)](https://github.com/ndrorchestration/Agentic-Governance-Orchestrator) — separate governance/evaluation research track
 - [Acoustic-mesh](https://github.com/ndrorchestration/Acoustic-mesh) — separate acoustic/signal-processing track
 - [Driftwatch](https://github.com/ndrorchestration/Driftwatch) — separate drift-detection track
 - [junior-apogee-app](https://github.com/ndrorchestration/junior-apogee-app) — separate evaluation/QA track
